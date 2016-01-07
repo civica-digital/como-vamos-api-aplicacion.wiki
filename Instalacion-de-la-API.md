@@ -22,7 +22,11 @@ numpy
 
 ##Proceso de instalación
 
-Puedes instalar la API haciendo un clone al repositorio en l que te encuentras, de la forma:
+Puedes instalar la API haciendo un clone a este repositorio, de la forma:
+
+`
+git clone https://github.com/ricalanis/como-vamos-api.git
+`
 
 Tras instalar las dependencias de python nesesarios. Procedamos a descargar los archivos lote, objetivos y subjetivos, de cada ciudad. Almacenalos en la carpeta data, dentro del directorio raíz de la aplicación. 
 
