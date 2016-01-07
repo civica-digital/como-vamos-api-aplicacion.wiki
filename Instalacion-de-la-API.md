@@ -1,6 +1,5 @@
 ## Dependencias
 
-Dependencias
 `
 Python 2.7 `
 
