@@ -1,8 +1,10 @@
 ## Dependencias
 
 Dependencias
+`
 Python 2.7
 MongoDB corriendo en el puerto default
+`
 
 Dependencias de Python para correr la API
 '
