@@ -1,4 +1,4 @@
-La API que Generaste contiene tres endpoints importantes
+La API contiene tres endpoints importantes
 `
 /cities
 `
