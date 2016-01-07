@@ -2,7 +2,7 @@
 
 Dependencias
 `
-Python 2.7
+Python 2.7 \n
 MongoDB corriendo en el puerto default
 `
 
