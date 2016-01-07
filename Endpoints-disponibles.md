@@ -5,7 +5,7 @@ La API contiene tres endpoints importantes
 
 Produce el archivo json (grande) de datos que contiene cada una de las ciudades, sus indicadores y descripciones. Este endpoint sirve para llenar los menús de la Aplicación.
 
-Actualmente, la aplicación se encuentra:
+Puedes ver un ejemplo de este endpoint aquí:
 http://104.197.100.142:5000/cities
 
 `
@@ -14,7 +14,7 @@ http://104.197.100.142:5000/cities
 
 Produce el archivo json que contiene los datos específicos del indicador y ciudad seleccionados, y los muestra en una línea del tiempo. Con este archivo, se llenan las visualizaciones de datos.
 
-Actualmente, la aplicación se encuentra:
+Puedes ver un ejemplo de este endpoint aquí:
 http://104.197.100.142:5000/indicator?city=Cartagena&indicator=0-PD-33
 
 `
@@ -23,7 +23,7 @@ http://104.197.100.142:5000/indicator?city=Cartagena&indicator=0-PD-33
 
 Entrega todas las ciudades que contienen dicho indicador. Este endpoint alimenta los mapas generados en la parte baja de la aplicación
 
-Una respuesta de este indicador tiene la forma:
+Puedes ver un ejemplo de este endpoint aquí:
 http://104.197.100.142:5000/cities_with_indicator?indicator=0-PD-33
 
 `
@@ -32,4 +32,5 @@ http://104.197.100.142:5000/cities_with_indicator?indicator=0-PD-33
 
 Entrega un archivo separado por comas, de los valores de los indicadores seleccionados. Ambos indicadores y ciudades, son opcionales.
 
+Puedes ver un ejemplo de este endpoint aquí:
 http://104.197.100.142:5000/data.csv?city_1=Cartagena&indicator_1=0-PD-33&city_2=Ibagu%C3%A9&indicator_2=1-SA-111
