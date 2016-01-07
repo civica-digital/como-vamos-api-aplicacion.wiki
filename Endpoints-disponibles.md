@@ -27,7 +27,7 @@ Puedes ver un ejemplo de este endpoint aquí:
 http://104.197.100.142:5000/cities_with_indicator?indicator=0-PD-33
 
 `
-/data.csv?city_1=:ciudad_1&indicator_1=:indicator_1&city_2=:ciudad_2&indicator_2=:indicador_2
+/data.csv?city_1=:ciudad_1&indicator_1=:indicador_1&city_2=:ciudad_2&indicator_2=:indicador_2
 `
 
 Entrega un archivo separado por comas, de los valores de los indicadores seleccionados. Ambos indicadores y ciudades, son opcionales.
