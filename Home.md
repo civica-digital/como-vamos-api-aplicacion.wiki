@@ -1,0 +1,3 @@
+Para alimentar la Aplicación de este proyecto, construimos una API secundaria para la red que permite el consumo de la información de los indicadores de la red. Se tomó esta decisión, ya que la API de CKAN, aún y cuando útil para el consumo de datos, se vuelve impráctica para traerse bases de datos completas. 
+
+Preferimos un método más sencillo, que, dados los datos en lote de cada ciudad (esto es, los archivos cuyo ID en ckan terminan en _lote, y que están marcados con dicha etiqueta), creamos una API que ayuda a consumir de manera más efectiva las aplicaciones que buscan hacer cruces de variables.
