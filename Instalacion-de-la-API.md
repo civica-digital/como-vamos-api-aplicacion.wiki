@@ -33,8 +33,9 @@ Tras instalar las dependencias de python nesesarios. Procedamos a descargar los 
 Verifica que tu mongodb esté corriendo, y procede a correr el código fill.db.
 
 `
-python fill.db
+python fill_db.py
 `
+Para agregar una ciudad más, solo hace falta agregar sus archivos de diccionarios objetivos y subjetivos; Y las bases de datos con la estructura del resto de la red. Y agregar el nombre de la ciudad en la variable "cities_pretty_name"en la línea 25 de "fill_db.py"
 
 Tras realizar esto, la API debe de estar lista para correr. Corre el código:
 
