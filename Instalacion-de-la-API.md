@@ -37,7 +37,7 @@ python fill_db.py
 `
 
 
-Para agregar una ciudad más, solo hace falta agregar sus archivos de diccionarios objetivos y subjetivos; Y las bases de datos con la estructura del resto de la red. Y agregar el nombre de la ciudad en la variable "cities_pretty_name"en la línea 25 de "fill_db.py"
+Para agregar una ciudad más, solo hace falta agregar sus archivos de diccionarios y las bases de datos con la estructura del resto de la red en la carpeta data. Y agregar el nombre de la ciudad, de manera plana y de manera descriptiva en la variable "cities_pretty_name"en la línea 25 de "fill_db.py"; Además, agrega la ciudad a la variable "geocities" en la línea 12 con el formato de las demás ciudades, cuidando que sea consistente con la forma en la que la nombraste en "fill_db.py"
 
 Si hace falta volver a llenar la base de la aplicación, corre:
 
