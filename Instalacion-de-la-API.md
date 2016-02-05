@@ -41,9 +41,9 @@ Para agregar una ciudad más, solo hace falta agregar sus archivos de diccionari
 
 Si hace falta volver a llenar la base de la aplicación, corre:
 
-´
+`
 db.test_cities.remove({})
-´
+`
 
 Tras realizar esto, la API debe de estar lista para correr. Corre el código:
 
