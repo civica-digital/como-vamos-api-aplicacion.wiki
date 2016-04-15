@@ -33,10 +33,11 @@ git clone https://github.com/ricalanis/como-vamos-api.git
 Tras instalar las dependencias de python nesesarios. Procedamos a descargar los archivos lote, objetivos y subjetivos, de cada ciudad. Almacenalos en la carpeta `data`, dentro del directorio raíz de la aplicación. 
 
 Para cada ciudad se necesita:
-1. Datos Objetivos en Lote
-2. Diccionario de Datos Objetivos en Lote 
-3. Datos Subjetivos en Lote
-4. Diccionario de Datos Subjetivos en Lote
+
+* Datos Objetivos en Lote
+* Diccionario de Datos Objetivos en Lote 
+* Datos Subjetivos en Lote
+* Diccionario de Datos Subjetivos en Lote
 
 Verifica que tu mongodb esté corriendo, y procede a correr el código fill.db.
 
