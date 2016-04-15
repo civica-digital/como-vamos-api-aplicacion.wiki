@@ -20,6 +20,8 @@ json
 numpy
 `
 
+Puedes instalar estas dependencias mediante `pip3 install -r requirements.txt`
+
 ##Proceso de instalación
 
 Puedes instalar la API haciendo un clone a este repositorio, de la forma:
