@@ -30,7 +30,7 @@ Puedes instalar la API haciendo un clone a este repositorio, de la forma:
 git clone https://github.com/ricalanis/como-vamos-api.git
 `
 
-Tras instalar las dependencias de python nesesarios. Procedamos a descargar los archivos lote, objetivos y subjetivos, de cada ciudad. Almacenalos en la carpeta `data`, dentro del directorio raíz de la aplicación. 
+Tras instalar las dependencias de python necesarios. Procedamos a descargar los archivos lote, objetivos y subjetivos, de cada ciudad. Almacénalos en la carpeta `data`, dentro del directorio raíz de la aplicación. Esto no aplica para la red completa.
 
 Para cada ciudad se necesita:
 
