@@ -1,7 +1,7 @@
 ## Dependencias
 
 `
-Python 2.7 `
+Python >=2.7 `
 
 `
 MongoDB corriendo en el puerto default en localhost. 
@@ -20,7 +20,7 @@ json
 numpy
 `
 
-Puedes instalar estas dependencias mediante `pip3 install -r requirements.txt`
+Puedes instalar estas dependencias mediante `pip install -r requirements.txt`
 
 ##Proceso de instalación
 
